@@ -1,4 +1,4 @@
-# Virtual-SWD-Host
+# Virtual-SWD-Host-Bit-Bang
 Virtual SWD host peripheral for handling transactions on physical and data link layers (bit-bang of individual transactions)
 
 Cross-platform virtual peripheral device for bit-banging SWD communication as SWD host.
