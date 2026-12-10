@@ -103,6 +103,7 @@ int main() {
 
 	//Testing reset sequence
 	swdio_bit = 0;
+	rbit = 0;
 	for (int i = 0; i < 256; i++)
 		swdio[i] = 0;
 
@@ -121,6 +122,7 @@ int main() {
 
 	//Testing write
 	swdio_bit = 0;
+	rbit = 0;
 	for (int i = 0; i < 256; i++)
 		swdio[i] = 0;
 	SWD.CR = (SWD.CR & ~(SWDHOST_CR_OP | SWDHOST_CR_TRNCYC | SWDHOST_CR_TRDUMMY))
@@ -170,6 +172,7 @@ int main() {
 
 	//Testing custom bit sequence
 	swdio_bit = 0;
+	rbit = 0;
 	for (int i = 0; i < 256; i++)
 		swdio[i] = 0;
 	SWD.CR = (SWD.CR & ~(SWDHOST_CR_OP | SWDHOST_CR_TRNCYC))
