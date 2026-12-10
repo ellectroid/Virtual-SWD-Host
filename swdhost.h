@@ -35,7 +35,7 @@
  - SWD Host drives SWDIO on falling edge, samples on falling edge
  - SWD Target drives SWDIO on rising edge, samples on rising edge
  - SWD Host does not drive SWDIO during turnaround stages
- - SWD Reset sequence (50xHIGH + 2xLOW)
+ - SWD Reset sequence (50xHIGH + 16xLOW)
  - SWD Read & Write transactions
  - Optional data phase after WAIT/FAULT on read or write request (sticky overrun)
  - Configurable turnaround duration (1-8 cycles; Default: 1)
